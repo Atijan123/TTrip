@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "362611855998",
+    "project_id": "ttrip-5b8e1",
+    "storage_bucket": "ttrip-5b8e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362611855998:android:4e233c0a154f44dfb4be2f",
+        "android_client_info": {
+          "package_name": "com.example.rider_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYiCGmrpozvEH3T8AGWWa9jtXhVvq6i6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
