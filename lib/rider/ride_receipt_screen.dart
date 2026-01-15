@@ -245,7 +245,7 @@ class RideReceiptScreen extends StatelessWidget {
                     ),
 
                     if (driverId != null)
-                      _line('Driver', driverId.substring(0, 6) + '…'),
+                      _line('Driver', '${driverId.substring(0, 6)}…'),
 
                     if (driverEarnings != null) ...[
                       const SizedBox(height: 6),

@@ -44,7 +44,7 @@ class _DriverRateRiderDialogState extends State<DriverRateRiderDialog> {
         final latestRide = await tx.get(rideRef);
         if (!latestRide.exists) return;
 
-        final data = latestRide.data() as Map<String, dynamic>? ?? {};
+        final data = latestRide.data() ?? {};
         final status = (data['status'] ?? '') as String;
 
         // Only rate completed rides
